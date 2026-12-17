@@ -35,14 +35,17 @@ struct YourApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
-                .onOpenURL { url in _ = Codelloy.handleLink(url) }
+                .onOpenURL { url in
+                    // Not a Codelloy link, for example shop://product/42. Your app opens it.
+                    if !Codelloy.handleLink(url), url.scheme == "shop" { /* open url in your app */ }
+                }
                 .onContinueUserActivity(NSUserActivityTypeBrowsingWeb) { activity in _ = Codelloy.handleLink(activity) }
         }
     }
 }
 ```
 
-`handleLink` returns `true` for a link on a link domain of your organisation, and the SDK gives the link to `onLink`. It returns `false` for each other URL, and the app handles that URL itself.
+`handleLink` returns `true` for a link on a link domain of your organisation, and the SDK gives the link to `onLink`. It returns `false` for each other URL, for example one with your own scheme such as `shop://product/42`, and the app handles that URL itself. When your app is installed, a link on the shared Codelloy host opens it through your scheme: `handleLink` returns `false` and `onLink` does not get it, so open it in `onOpenURL`, as above. At the very first launch, `handleLink` returns `false` until the SDK has the list of link domains. Register the scheme under **URL Types** on the **Info** tab of the app target, or as `CFBundleURLTypes` in `Info.plist`.
 
 ## Universal Links
 
