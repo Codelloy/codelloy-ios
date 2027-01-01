@@ -1,0 +1,76 @@
+Codelloy SDK License
+
+Version 1.0, January 1, 2027
+
+This license is between you and Codelloy UG (haftungsbeschränkt), Berlin, Germany ("Codelloy", "we"). Our full company details are in the Impressum (https://codelloy.com/impressum). It covers the Codelloy SDK for Android and the Codelloy SDK for iOS in the compiled form in which we publish them, with the files we ship with them (the "SDK"). By adding the SDK to an app, you accept this license. If you act for a company, "you" means that company.
+
+The Codelloy React Native package has its own license (MIT). It needs the SDK, and this license applies to the SDK it uses.
+
+1. What you may do
+
+We grant you a free, non-exclusive, worldwide, royalty-free right, for as long as this license lasts, to:
+
+- (a) use the SDK to develop, test and run your apps with the Codelloy services; and
+- (b) distribute the SDK in object code only, as a built-in part of your apps.
+
+You may let contractors do this for you, let app stores and other distributors deliver your apps, and let end users run them. You are responsible for your contractors. You may keep copies of the SDK in your build systems and package caches. Standard build steps, such as linking, shrinking, obfuscating and signing your app, are allowed.
+
+You may not transfer this license or grant others more rights than this section allows.
+
+2. What you may not do
+
+You may not:
+
+- (a) distribute, sell, rent or publish the SDK on its own, or as part of another SDK or developer tool;
+- (b) use the SDK with a service other than Codelloy;
+- (c) reverse engineer, decompile, disassemble or modify the SDK, or create works based on it;
+- (d) bypass or interfere with API keys, signatures, rate limits, usage limits or other technical limits of the SDK or the Codelloy services; or
+- (e) remove copyright or license notices from the SDK.
+
+Points (c) and (d) do not apply where the law gives you a right that a contract cannot take away. Examples are the rights to observe and test a program, and to decompile it to the extent needed for interoperability, under Directive 2009/24/EC and sections 69d and 69e of the German Copyright Act (UrhG).
+
+3. Ownership
+
+The SDK is licensed, not sold. We and our licensors keep all rights that this license does not expressly grant. This license gives you no right to the Codelloy name, logos or other marks, except to state truthfully that your app uses Codelloy.
+
+4. Third-party components
+
+Third-party components that come with the SDK, or that your build tools download because the SDK needs them, stay under their own licenses. If an SDK release contains such components, we list them in a NOTICES file with that release.
+
+5. The Codelloy services and personal data
+
+The SDK works only with the Codelloy services. The Codelloy Terms of Service (https://codelloy.com/terms) govern those services. Where we process personal data for you, we do so as your processor, and we enter into a data processing agreement with you as the Terms of Service describe.
+
+You decide how your app uses the SDK. You are responsible for telling your end users about it, and for getting any consent that the law requires before the SDK reads or sends data.
+
+6. End of this license
+
+If you break this license, we may end it by written notice if you do not fix the breach within 30 days after we ask you to. We may end it at once if the breach is serious and we cannot reasonably be expected to wait. This license also ends when your Codelloy account ends.
+
+When this license ends, you must stop adding the SDK to new releases of your apps. If it ends with your account, you have 30 days to do so. App versions that you published before may stay available, and end users may keep using them. For those versions, sections 1(b) and 2 continue to apply. Sections 3 and 7 to 9 also continue.
+
+7. No warranty
+
+The SDK is free of charge and is provided "as is". We do not promise that it is free of errors, that it fits a particular purpose, or that it will always be available or supported. This does not limit our liability under section 8, or for defects that we fraudulently concealed.
+
+8. Liability
+
+No limit. Nothing in this license limits our liability for intent or gross negligence, for injury to life, body or health, for fraudulent misrepresentation, under the German Product Liability Act (Produkthaftungsgesetz), or where the law does not allow a limit.
+
+Ordinary negligence. For ordinary negligence, we are liable only if we breach an essential obligation. An essential obligation is one that must be met for this license to work at all, and on which you may normally rely. In that case our liability is limited to the damage that is typical and foreseeable for a free license of this kind, and per event to the greater of (a) the subscription fees you paid us in the 12 months before the event, and (b) EUR 500. This is the same limit as in the Terms of Service. The two do not add up.
+
+Otherwise our liability for ordinary negligence is excluded.
+
+If you are a consumer, these limits apply only as far as mandatory consumer law allows.
+
+9. General
+
+Versions. The license version shipped with an SDK release governs that release. A later version of this license applies only to SDK releases that ship with it.
+
+Law and courts. German law applies, without the UN Convention on Contracts for the International Sale of Goods (CISG) and without conflict-of-law rules that lead to another law. If you are a business, the courts of Berlin, Germany have exclusive jurisdiction. If you are a consumer, you keep the protection of the mandatory law of the country where you live, and may also sue there.
+
+Severability. If a part of this license is invalid, the rest stays in force.
+
+Contact: legal@codelloy.com
+
+© 2026 Codelloy UG (haftungsbeschränkt). All rights reserved.

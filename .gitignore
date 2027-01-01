@@ -1,0 +1,18 @@
+.DS_Store
+
+# Xcode and SwiftPM
+.build/
+.swiftpm/
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Local values and local SDK builds. No identifying data in git.
+Local.xcconfig
+Keys.swift
+*.xcframework
+*.xcframework.zip
+
+# Xcode writes it for the example. scripts/update-release.sh needs a clean work tree.
+Package.resolved

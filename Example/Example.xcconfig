@@ -1,0 +1,8 @@
+// Placeholders only. No identifying data in git.
+// Put your values in Local.xcconfig (gitignored). See Local.xcconfig.example.
+
+DEVELOPMENT_TEAM =
+PRODUCT_BUNDLE_IDENTIFIER = com.example.codelloy
+EXAMPLE_LINK_DOMAIN = links.example.com
+
+#include? "Local.xcconfig"

@@ -1,0 +1,6 @@
+// Copy this file to Keys.swift and set your key. Git ignores Keys.swift.
+
+enum Keys {
+    /// The SDK key of your organisation. Use the test key for a development build.
+    static let codelloy = "YOUR_SDK_TEST_KEY"
+}
